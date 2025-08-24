@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADIP - Agro-Processing Data Insights Portal</title>
+    <meta name="description" content="Open-source agricultural data analytics platform delivering commodity pricing, supply chain insights, and efficiency benchmarks for the agro-processing sector.">
+    <meta name="keywords" content="agriculture, commodity prices, forecasting, agricultural data, supply chain">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="ADIP - Agro-Processing Data Insights Portal">
+    <meta property="og:description" content="Comprehensive agricultural data analytics with price forecasts and market intelligence">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/images/adip-preview.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    
+    <!-- Styles -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .stat-number { font-size: 2.5rem; font-weight: 700; }
+        .loading { opacity: 0.6; animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-seedling text-green-600 text-2xl mr-2"></i>
+                        <span class="font-bold text-xl text-gray-900">ADIP</span>
+                    </div>
+                    <div class="hidden md:ml-10 md:flex md:space-x-8">
+                        <a href="#overview" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium">Overview</a>
+                        <a href="#dashboards" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium">Dashboards</a>
+                        <a href="#api" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium">API</a>
+                        <a href="#data" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium">Data</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
+                        <span class="text-sm text-gray-600">System Online</span>
+                    </div>
+                    <a href="/docs" class="bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-green-700 transition duration-300">
+                        API Docs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                Agro-Processing Data Insights Portal
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90">
+                Open-source agricultural data analytics delivering commodity pricing, supply chain insights, and efficiency benchmarks for the global agro-processing sector.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#dashboards" class="bg-white text-purple-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">
+                    <i class="fas fa-chart-line mr-2"></i>View Dashboards
+                </a>
+                <a href="/docs" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-purple-700 transition duration-300">
+                    <i class="fas fa-code mr-2"></i>Explore API
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Overview -->
+    <section id="overview" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Real-Time Agricultural Intelligence</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Aggregating data from leading sources to provide comprehensive market insights
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="stat-number text-green-600">25+</div>
+                    <p class="text-gray-600 font-medium">Commodities Tracked</p>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number text-blue-600">150+</div>
+                    <p class="text-gray-600 font-medium">Markets Covered</p>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number text-purple-600">1.2M+</div>
+                    <p class="text-gray-600 font-medium">Price Data Points</p>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number text-orange-600">15+</div>
+                    <p class="text-gray-600 font-medium">Countries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboards Section -->
+    <section id="dashboards" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Interactive Dashboards</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive analytics powered by Power BI with real-time data integration
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-chart-line text-2xl text-blue-600 mr-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900">Commodity Trends</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Price and volume time series with YoY comparisons and volatility analysis.</p>
+                    <div class="bg-gray-100 p-4 rounded text-center">
+                        <i class="fas fa-chart-bar text-4xl text-gray-400 mb-2"></i>
+                        <p class="text-gray-500">Power BI Dashboard Placeholder</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-map text-2xl text-green-600 mr-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900">Price Heatmaps</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Regional price comparisons and seasonal pattern analysis.</p>
+                    <div class="bg-gray-100 p-4 rounded text-center">
+                        <i class="fas fa-map text-4xl text-gray-400 mb-2"></i>
+                        <p class="text-gray-500">Power BI Dashboard Placeholder</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-crystal-ball text-2xl text-purple-600 mr-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900">Price Forecasts</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">30/90/180-day price projections with confidence intervals.</p>
+                    <div class="bg-gray-100 p-4 rounded text-center">
+                        <i class="fas fa-crystal-ball text-4xl text-gray-400 mb-2"></i>
+                        <p class="text-gray-500">Power BI Dashboard Placeholder</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-exclamation-triangle text-2xl text-red-600 mr-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900">Risk Analysis</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Supply chain risk index with automated alert system.</p>
+                    <div class="bg-gray-100 p-4 rounded text-center">
+                        <i class="fas fa-exclamation-triangle text-4xl text-gray-400 mb-2"></i>
+                        <p class="text-gray-500">Power BI Dashboard Placeholder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Section -->
+    <section id="api" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Developer API</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    RESTful API with comprehensive agricultural data endpoints
+                </p>
+            </div>
+            
+            <div class="bg-gray-900 rounded-lg p-6 text-white mb-8">
+                <h3 class="text-lg font-bold mb-4 text-green-400">Example API Calls</h3>
+                <div class="space-y-2 text-sm">
+                    <div><code class="text-green-300">GET /api/v1/commodities?category=cereals</code></div>
+                    <div><code class="text-blue-300">GET /api/v1/prices/latest?commodity_name=maize</code></div>
+                    <div><code class="text-purple-300">GET /api/v1/forecasts?horizon_days=30</code></div>
+                    <div><code class="text-yellow-300">GET /api/v1/markets?country=Nigeria</code></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Sources Section -->
+    <section id="data" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Data Sources</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Aggregating data from leading international and national agricultural agencies
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <i class="fas fa-globe text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="font-bold text-gray-900 mb-2">FAOSTAT</h3>
+                    <p class="text-gray-600 text-sm">Global agricultural production, trade, and consumption data from the UN FAO.</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <i class="fas fa-university text-4xl text-green-600 mb-4"></i>
+                    <h3 class="font-bold text-gray-900 mb-2">World Bank</h3>
+                    <p class="text-gray-600 text-sm">Commodity price indices and macroeconomic indicators.</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <i class="fas fa-building text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="font-bold text-gray-900 mb-2">National Agencies</h3>
+                    <p class="text-gray-600 text-sm">Market prices from national statistical offices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <i class="fas fa-seedling text-green-500 text-2xl mr-2"></i>
+                <span class="font-bold text-xl">ADIP</span>
+            </div>
+            <p class="text-gray-400 text-sm mb-6">
+                Open-source agricultural data analytics for the global agro-processing community.
+            </p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://github.com/olachiamachukwu4-hub/ADIP" class="text-gray-400 hover:text-white">
+                    <i class="fab fa-github text-xl"></i> GitHub
+                </a>
+                <a href="/docs" class="text-gray-400 hover:text-white">
+                    <i class="fas fa-book text-xl"></i> Documentation
+                </a>
+                <a href="/api/v1" class="text-gray-400 hover:text-white">
+                    <i class="fas fa-code text-xl"></i> API
+                </a>
+            </div>
+            <div class="border-t border-gray-800 pt-6">
+                <p class="text-gray-500 text-sm">
+                    © 2024 ADIP. Licensed under MIT License. Built with ❤️ for the global agro-processing community.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

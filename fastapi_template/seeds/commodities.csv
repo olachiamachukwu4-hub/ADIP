@@ -1,0 +1,11 @@
+commodity_id,name,category,grade,hs_code,description,unit_of_measure
+550e8400-e29b-41d4-a716-446655440001,Maize,Cereals,Grade 1,1005,Yellow corn for feed and food,kg
+550e8400-e29b-41d4-a716-446655440002,Wheat,Cereals,Hard Red Winter,1001,Hard red winter wheat,kg
+550e8400-e29b-41d4-a716-446655440003,Rice,Cereals,Long Grain,1006,Long grain white rice,kg
+550e8400-e29b-41d4-a716-446655440004,Soybeans,Oilseeds,Grade 1,1201,Soybeans for oil extraction,kg
+550e8400-e29b-41d4-a716-446655440005,Cassava,Roots and Tubers,Fresh,0714,Fresh cassava roots,kg
+550e8400-e29b-41d4-a716-446655440006,Yam,Roots and Tubers,Fresh,0714,Fresh yam tubers,kg
+550e8400-e29b-41d4-a716-446655440007,Cocoa Beans,Cash Crops,Grade 1,1801,Cocoa beans for processing,kg
+550e8400-e29b-41d4-a716-446655440008,Coffee,Cash Crops,Arabica,0901,Arabica coffee beans,kg
+550e8400-e29b-41d4-a716-446655440009,Palm Oil,Oils,Crude,1511,Crude palm oil,liters
+550e8400-e29b-41d4-a716-446655440010,Groundnuts,Oilseeds,In Shell,1202,Groundnuts in shell,kg

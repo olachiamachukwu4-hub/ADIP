@@ -1,0 +1,11 @@
+market_id,country,admin1,admin2,market_name,market_type,latitude,longitude,is_active
+660e8400-e29b-41d4-a716-446655440001,Nigeria,Lagos,Lagos Island,Lagos Commodity Exchange,wholesale,6.4541,3.3947,true
+660e8400-e29b-41d4-a716-446655440002,Nigeria,Kano,Kano,Dawanau Market,wholesale,12.0022,8.5919,true
+660e8400-e29b-41d4-a716-446655440003,Kenya,Nairobi,Nairobi,Nairobi Grain Exchange,wholesale,-1.2921,36.8219,true
+660e8400-e29b-41d4-a716-446655440004,Ghana,Greater Accra,Accra,Tema Port,export,5.6037,-0.1870,true
+660e8400-e29b-41d4-a716-446655440005,South Africa,Gauteng,Johannesburg,JSE Agricultural Products,wholesale,-26.2041,28.0473,true
+660e8400-e29b-41d4-a716-446655440006,Ethiopia,Addis Ababa,Addis Ababa,Addis Ababa Commodity Exchange,wholesale,9.0320,38.7469,true
+660e8400-e29b-41d4-a716-446655440007,Uganda,Central,Kampala,Nakawa Market,retail,0.3476,32.5825,true
+660e8400-e29b-41d4-a716-446655440008,Tanzania,Dar es Salaam,Kinondoni,Kariakoo Market,wholesale,-6.8160,39.2803,true
+660e8400-e29b-41d4-a716-446655440009,Zambia,Lusaka,Lusaka,Lusaka Commodity Exchange,wholesale,-15.3875,28.3228,true
+660e8400-e29b-41d4-a716-446655440010,Mali,Bamako,Bamako,Medina Market,wholesale,12.6392,-8.0029,true
